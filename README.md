@@ -1,5 +1,7 @@
 # Market Intelligence Bot
 
+[![CI](https://github.com/ChistoOleg/market-intel-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/ChistoOleg/market-intel-bot/actions/workflows/ci.yml)
+
 A self-hosted Telegram bot that sends a scheduled cross-asset market digest, plus
 analysed news and price alerts for the tickers you track. Each instance serves one
 owner, and optionally an allowlist of other users, using the owner's own API keys.
